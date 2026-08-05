@@ -1,0 +1,13 @@
+{
+	"compilerOptions": {
+		"composite": true,
+		"target": "esnext",
+		"module": "nodenext",
+		"moduleResolution": "nodenext",
+		"strict": true,
+		"outDir": "./lib/health-check/",
+		"rootDir": "../src/health-check/",
+		"types": ["node"]
+	},
+	"include": ["../src/health-check/**/*.ts", "../types/global.d.ts"]
+}

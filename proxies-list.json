@@ -1,0 +1,57 @@
+[
+	{"protocol": "http", "host": "8.221.139.222", "port": 9080, "region": "JP"},
+	{"protocol": "http", "host": "8.221.139.222", "port": 80, "region": "JP"},
+	{
+		"protocol": "http",
+		"host": "8.221.139.222",
+		"port": 31433,
+		"region": "JP"
+	},
+	{"protocol": "http", "host": "8.221.139.222", "port": 199, "region": "JP"},
+	{
+		"protocol": "http",
+		"host": "35.78.212.217",
+		"port": 32053,
+		"region": "JP"
+	},
+	{"protocol": "http", "host": "8.221.138.111", "port": 9080, "region": "JP"},
+	{
+		"protocol": "http",
+		"host": "140.227.61.201",
+		"port": 3128,
+		"region": "JP"
+	},
+	{"protocol": "http", "host": "47.91.29.151", "port": 80, "region": "JP"},
+	{"protocol": "http", "host": "47.91.29.151", "port": 9080, "region": "JP"},
+	{"protocol": "http", "host": "47.74.46.81", "port": 6606, "region": "JP"},
+	{"protocol": "http", "host": "47.91.29.151", "port": 90, "region": "JP"},
+	{"protocol": "http", "host": "47.91.29.151", "port": 4145, "region": "JP"},
+	{"protocol": "http", "host": "47.74.46.81", "port": 9098, "region": "JP"},
+	{"protocol": "http", "host": "8.221.138.111", "port": 5060, "region": "JP"},
+	{"protocol": "http", "host": "8.221.138.111", "port": 8072, "region": "JP"},
+	{"protocol": "http", "host": "20.27.14.220", "port": 8561, "region": "JP"},
+	{"protocol": "http", "host": "20.27.11.248", "port": 8561, "region": "JP"},
+	{"protocol": "http", "host": "45.146.163.31", "port": 80, "region": "JP"},
+	{"protocol": "http", "host": "8.221.139.222", "port": 8008, "region": "JP"},
+	{"protocol": "http", "host": "47.74.46.81", "port": 50, "region": "JP"},
+	{"protocol": "http", "host": "47.74.46.81", "port": 31433, "region": "JP"},
+	{"protocol": "http", "host": "8.221.141.88", "port": 144, "region": "JP"},
+	{"protocol": "http", "host": "8.221.141.88", "port": 5006, "region": "JP"},
+	{"protocol": "http", "host": "8.221.141.88", "port": 3128, "region": "JP"},
+	{"protocol": "http", "host": "8.221.141.88", "port": 80, "region": "JP"},
+	{"protocol": "http", "host": "8.221.141.88", "port": 5060, "region": "JP"},
+	{"protocol": "http", "host": "8.221.141.88", "port": 4002, "region": "JP"},
+	{"protocol": "http", "host": "8.221.141.88", "port": 1200, "region": "JP"},
+	{"protocol": "http", "host": "47.74.46.81", "port": 10000, "region": "JP"},
+	{
+		"protocol": "http",
+		"host": "61.118.38.234",
+		"port": 60808,
+		"region": "JP"
+	},
+	{"protocol": "http", "host": "8.221.139.222", "port": 443, "region": "JP"},
+	{"protocol": "http", "host": "8.221.139.222", "port": 5060, "region": "JP"},
+	{"protocol": "http", "host": "47.74.46.81", "port": 11310, "region": "JP"},
+	{"protocol": "http", "host": "47.91.29.151", "port": 194, "region": "JP"},
+	{"protocol": "http", "host": "47.91.29.151", "port": 3128, "region": "JP"}
+]
