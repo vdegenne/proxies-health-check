@@ -34,7 +34,7 @@
 				"./src/server/**/*.ts"
 			],
 			"output": [
-				"./lib/"
+				"./lib/server/"
 			]
 		},
 		"build:health-check": {

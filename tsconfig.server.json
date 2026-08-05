@@ -1,12 +1,11 @@
 {
 	"compilerOptions": {
-		"composite": true,
 		"target": "esnext",
 		"module": "nodenext",
 		"moduleResolution": "nodenext",
 		"strict": true,
 		"outDir": "./lib/server/",
-		"rootDir": "../src/server/"
+		"rootDir": "./src/server/"
 	},
-	"include": ["../src/server/**/*.ts", "../types/global.d.ts"]
+	"include": ["./src/server/**/*.ts", "./types/global.d.ts"]
 }
